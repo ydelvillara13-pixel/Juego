@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Juicio Disciplinario</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="stage">
+        <div class="spotlight"></div>
+        <div class="spotlight-secondary"></div>
+        <div class="game-shell">
+            <header class="hero-panel">
+                <div class="hero-brand">
+                    <span class="badge">CGD</span>
+                    <h1>Simulador de Juicio Disciplinario</h1>
+                </div>
+                <p>Juego interactivo basado en Ley 1952 de 2019 y Ley 2094 de 2021.</p>
+            </header>
+            <main class="quiz-card">
+                <section class="question-panel">
+                    <div class="question-header">
+                        <span id="stageLabel">Bloque de Introducción</span>
+                        <span id="progressLabel">Pregunta 1 de 10</span>
+                    </div>
+                    <div class="question-body">
+                        <p id="questionText">Cargando pregunta...</p>
+                    </div>
+                </section>
+                <section class="answers-panel">
+                    <button class="answer-btn" data-answer="A"><span>A</span><span class="answer-text" id="optionA">Opciones A</span></button>
+                    <button class="answer-btn" data-answer="B"><span>B</span><span class="answer-text" id="optionB">Opciones B</span></button>
+                    <button class="answer-btn" data-answer="C"><span>C</span><span class="answer-text" id="optionC">Opciones C</span></button>
+                    <button class="answer-btn" data-answer="D"><span>D</span><span class="answer-text" id="optionD">Opciones D</span></button>
+                </section>
+                <section class="feedback-panel hidden" id="feedbackPanel">
+                    <p class="feedback-title" id="answerResult">Respuesta correcta</p>
+                    <p class="feedback-text" id="feedbackText"></p>
+                    <button id="nextButton" class="next-btn">Siguiente pregunta</button>
+                </section>
+            </main>
+            <aside class="info-card">
+                <div class="info-section">
+                   
+                    <ul>
+                        <li><strong>Introducción:</strong> Presenta el juego como simulador disciplinario del CGD.</li>
+                        <li><strong>Bloque de Faltas:</strong> Preguntas sobre conductas prohibidas y tipo de falta.</li>
+                        <li><strong>Bloque de Sanciones:</strong> Preguntas sobre sanciones y tiempos de inhabilidad.</li>
+                        <li><strong>Bloque de Procedimiento:</strong> Preguntas sobre etapas y titularidad de la acción disciplinaria.</li>
+                    </ul>
+                </div>
+                <div class="info-section">
+                    <h2>Estructura del juego</h2>
+                    <p>Usa un panel principal para la pregunta y cuatro paneles inferiores con bordes biselados.</p>
+                    <p>Mantén ambiente moderno: azul profundo, dorado y neón cian, con focos centrados.</p>
+                </div>
+            </aside>
+        </div>
+    </div>
+    <script src="../Js/script.js"></script>
+</body>
+</html>
